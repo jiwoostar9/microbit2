@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="3q{y|bhD[$j_U*2hyyFL">lights on ❤️</variable></variables><block type="input_on_sound" id="RaQX$b[zxdzKB1s({O%E" x="0" y="0"><field name="sound">DetectedSound.Loud</field><statement name="HANDLER"><block type="variables_set" id=".8]#E+ZpN*0dYZOO3}yp"><field name="VAR" id="3q{y|bhD[$j_U*2hyyFL">lights on ❤️</field><value name="VALUE"><shadow type="math_number" id="Ir}LXBo0K*%w37frg-Av"><field name="NUM">0</field></shadow></value></block></statement></block><block type="device_show_leds" id="unc~,QzQegr6dgU4Xu:r" disabled-reasons="pxt_automatic_disabled" x="321" y="27"><field name="LEDS">`
+        # . # . # 
+        . # # # . 
+        # # # # # 
+        . # # # . 
+        # . # . #
+        `</field></block></xml>
